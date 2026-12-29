@@ -72,6 +72,22 @@ I work on **TrackRoster**, a multi-tenant SaaS platform for managing sales prosp
 - Worked with international clients to clarify requirements and turn them into tasks for internal teams.
 - Led a **10-person team** for one year, coordinating daily operations and resolving customer and seller escalations through Zendesk.
 
+## Education
+
+**M.S. in Software Engineering · EPITA**  
+Paris, France · March 2025 – January 2028 (expected)
+
+**B.S. in Computer Science · Lahore Garrison University**  
+Lahore, Pakistan · September 2018 – October 2022
+
+## Certifications
+
+- AWS Certified Cloud Practitioner
+- Data Structures and Algorithms · Amazon via Coursera
+- Full Stack Web Development · Amazon via Coursera
+- Rust Fundamentals
+- Develop Generative AI Applications
+
 ## Tools I use
 
 | Area | Technologies |
