@@ -39,17 +39,38 @@ I built this Gemma 4 hackathon prototype for times when hospital systems go offl
 - [Rust social app](https://github.com/zainsubhani/Rust_SocialAppAxum) · An Axum backend for users, posts, and follows. I’m learning how Rust handles ownership and how to use Tokio and SQLx for asynchronous database queries.
 - [Twitter clone API](https://github.com/zainsubhani/EPITA_TwitterClone) · A Node.js and MongoDB REST API for accounts, posts, timelines, and follow relationships.
 
-## Engineering experience
+## Professional experience
 
-**Software Engineer at Intertrad** · September 2026 – Present
+### Full Stack Software Engineer · Intertrad SAS
+*September 2026 – Present · Paris, France*
 
-TrackRoster is a multi-tenant SaaS platform for managing sales prospects and team workflows. In my first two months, the team merged **53 of my pull requests** covering new features, database changes, and production fixes.
+I work on **TrackRoster**, a multi-tenant SaaS platform for managing sales prospects and team workflows. In my first two months, the team merged **53 of my pull requests** covering new features, database changes, and production fixes.
 
-- Build REST endpoints in NestJS and connect them to Next.js and React interfaces.
-- Implement user invitations, authentication, and role-based permissions that keep each organization’s data separate.
-- Work on PostgreSQL migrations with Drizzle ORM and background jobs with Redis workers.
-- Use structured logs and slow query analysis to diagnose production issues, then add a regression test for each fix.
+- Build REST APIs in NestJS and connect them to Next.js and React interfaces.
+- Implement invitations, authentication, and role-based permissions to keep each organization’s data separate.
+- Manage PostgreSQL migrations with Drizzle ORM and run background jobs with Redis workers.
+- Diagnose production bugs using structured logs and slow queries, then add a regression test for each fix.
 - Deploy services on Vercel and Render and maintain their environment configuration.
+
+### Full Stack & Automation Engineer (Intern) · ekwip
+*September 2025 – October 2025 · Belgium*
+
+- Built a Python pipeline that processed product catalogs from **50+ suppliers** across different file formats, reducing manual data entry.
+- Combined image preprocessing, computer vision, and reverse image search to fill in missing product attributes.
+- Built a Next.js dashboard so the team could review AI-generated product details before publishing them.
+
+### Full Stack Developer (MERN) · SeeBiz Pvt Ltd
+*November 2022 – April 2023 · Lahore, Pakistan*
+
+- Built and optimized REST APIs using Node.js, Express, and MongoDB.
+- Rebuilt user workflows in React as part of a Scrum team.
+
+### Marketplace Operations & Technical Support · TransData
+*September 2017 – April 2021 · Lahore, Pakistan*
+
+- Managed marketplace operations across Amazon, Walmart, and eBay.
+- Worked with international clients to clarify requirements and turn them into tasks for internal teams.
+- Led a **10-person team** for one year, coordinating daily operations and resolving customer and seller escalations through Zendesk.
 
 ## Tools I use
 
